@@ -1,5 +1,5 @@
 <p align="center">
-<img src="assets/github-banner.png" alt="Mouhamadou Fadel FALL - Géomatique" width="100%">
+  <img src="assets/github-banner.png" alt="Mouhamadou Fadel FALL - Géomatique" width="100%">
 </p>
 
 <h1 align="center">Mouhamadou Fadel FALL 👋</h1>
@@ -28,9 +28,6 @@ Plateforme WebGIS consacrée à la cartographie et à l'analyse spatiale des str
 
 **🛰️ Dynamique de l'urbanisation**
 Étude de l'évolution de l'occupation du sol et de la dynamique urbaine par télédétection.
-
-**🌐 [Portfolio géomatique](https://github.com/fallmouhamadoufadel/portfolio)**
-Portfolio personnel destiné à présenter mon parcours, mes compétences techniques, mes réalisations et mes travaux en géomatique.
 
 ## 🛠️ Technologies et outils
 
@@ -82,7 +79,7 @@ Continuer à développer mes compétences en géomatique, approfondir mes connai
   <a href="mailto:fallmouhamadoufadel01@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="[https://www.linkedin.com/in/TON_IDENTIFIANT](https://www.linkedin.com/in/mouhamadoufadelfall/)">
+  <a href="https://www.linkedin.com/in/mouhamadoufadelfall/">
     <img src="https://img.shields.io/badge/LinkedIn-Mon%20profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
