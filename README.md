@@ -60,6 +60,15 @@ Approfondir mes compétences en géomatique, développer des solutions géospati
 ## 🕒 Activité récente
 
 <!-- REPOS:START -->
+**0** dépôts publics · **0** ⭐ · **0** langages
+
+| Projet | Description | Langage | Dernière mise à jour |
+|--------|-------------|---------|----------------------|
+
+**Répartition des langages**
+
+| Langage | Dépôts | Part |
+|---------|--------|------|
 <!-- REPOS:END -->
 
 ## 📊 Statistiques GitHub
