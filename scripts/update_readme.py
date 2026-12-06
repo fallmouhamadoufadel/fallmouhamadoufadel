@@ -2,6 +2,7 @@
 
 import os
 import re
+from collections import Counter
 from pathlib import Path
 
 import requests
@@ -39,15 +40,19 @@ def keep_relevant(repos: list[dict], username: str) -> list[dict]:
     ]
 
 
-def build_section(repos: list[dict]) -> str:
-    """Construit le bloc Markdown : un résumé chiffré puis un tableau."""
+def build_summary(repos: list[dict]) -> str:
+    """Construit la ligne de chiffres clés."""
     total_stars = sum(repo["stargazers_count"] for repo in repos)
     languages = {repo["language"] for repo in repos if repo["language"]}
-
-    lines = [
+    return (
         f"**{len(repos)}** dépôts publics · **{total_stars}** ⭐ · "
-        f"**{len(languages)}** langages",
-        "",
+        f"**{len(languages)}** langages"
+    )
+
+
+def build_repos_table(repos: list[dict]) -> str:
+    """Construit le tableau des dépôts les plus récemment modifiés."""
+    lines = [
         "| Projet | Description | Langage | Dernière mise à jour |",
         "|--------|-------------|---------|----------------------|",
     ]
@@ -59,6 +64,20 @@ def build_section(repos: list[dict]) -> str:
             f"| [{repo['name']}]({repo['html_url']}) | {description} "
             f"| {language} | {updated} |"
         )
+    return "\n".join(lines)
+
+
+def build_languages_table(repos: list[dict]) -> str:
+    """Construit le tableau de répartition des langages par nombre de dépôts."""
+    counts = Counter(repo["language"] for repo in repos if repo["language"])
+    total = sum(counts.values())
+
+    lines = [
+        "| Langage | Dépôts | Part |",
+        "|---------|--------|------|",
+    ]
+    for language, count in counts.most_common():
+        lines.append(f"| {language} | {count} | {count / total * 100:.0f} % |")
     return "\n".join(lines)
 
 
@@ -75,7 +94,15 @@ def replace_section(content: str, new_section: str) -> str:
 
 def main() -> None:
     repos = keep_relevant(fetch_repos(USERNAME), USERNAME)
-    section = build_section(repos)
+
+    section = "\n\n".join(
+        [
+            build_summary(repos),
+            build_repos_table(repos),
+            "**Répartition des langages**",
+            build_languages_table(repos),
+        ]
+    )
 
     content = README_PATH.read_text(encoding="utf-8")
     README_PATH.write_text(replace_section(content, section), encoding="utf-8")
