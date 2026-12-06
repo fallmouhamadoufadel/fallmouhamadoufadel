@@ -1,31 +1,38 @@
-# Salut, je suis Mouhamadou Fadel FALL 👋
+<p align="center">
+<img src="assets/github-banner.png" alt="Mouhamadou Fadel FALL - Géomatique" width="100%">
+</p>
+
+<h1 align="center">Mouhamadou Fadel FALL 👋</h1>
+
+<p align="center">
+  <strong>Étudiant en Géomatique | SIG · Cartographie · Télédétection · Topographie</strong>
+</p>
 
 Étudiant en **Géomatique** à l'Université Iba Der Thiam de Thiès (UIDT), au sein de l'**UFR Sciences de l'Ingénieur (UFR-SI)**, au Sénégal.
 
-Je m'intéresse aux **Systèmes d'Information Géographique (SIG)**, à la **cartographie**, à la **topographie**, à la **télédétection** et à l'**analyse spatiale**. Je m'investis dans le traitement et la valorisation des données géospatiales ainsi que dans le développement de solutions cartographiques et géonumériques.
+Je m'intéresse aux **Systèmes d'Information Géographique (SIG)**, à la cartographie, à la topographie, à la télédétection et à l'analyse spatiale. Je travaille sur le traitement et la valorisation des données géospatiales ainsi que sur le développement de solutions cartographiques et géonumériques.
 
-## 🔭 Domaines de travail
+## 🌍 Domaines d'intérêt
 
-- **SIG et analyse spatiale :** traitement, gestion et analyse de données géographiques.
-- **Cartographie :** conception de cartes thématiques et réalisation de cartes web interactives.
-- **Télédétection :** traitement et analyse d'images satellitaires.
-- **Topographie :** acquisition, traitement et exploitation de données topographiques.
-- **Développement géospatial :** conception de solutions WebGIS avec PostGIS, Leaflet, HTML, CSS et JavaScript.
-- **Programmation et automatisation :** utilisation de Python et R pour le traitement et l'analyse de données.
+- **Systèmes d'Information Géographique :** gestion des données spatiales, analyses géographiques et bases de données géographiques.
+- **Analyse spatiale :** distribution spatiale, accessibilité géographique, concentration spatiale et aide à la décision.
+- **Cartographie et WebGIS :** cartographie thématique, géovisualisation et développement de cartes interactives.
+- **Télédétection :** imagerie satellitaire, indices spectraux et suivi de l'évolution de l'occupation du sol.
+- **Topographie et géodésie :** acquisition de données, mesures de terrain, positionnement et systèmes de référence spatiale.
+- **Géomatique et programmation :** automatisation des traitements, analyse de données et conception de géoportails.
+
+## 📌 Projets à la une
+
+**🏥 [WebMapping Sanitaire de Thiès](https://github.com/fallmouhamadoufadel/webmapping_santer)**
+Plateforme WebGIS consacrée à la cartographie et à l'analyse spatiale des structures sanitaires de la ville de Thiès. Le projet mobilise PostgreSQL/PostGIS, PHP, Leaflet et JavaScript.
+
+**🛰️ Dynamique de l'urbanisation**
+Étude de l'évolution de l'occupation du sol et de la dynamique urbaine par télédétection.
+
+**🌐 [Portfolio géomatique](https://github.com/fallmouhamadoufadel/portfolio)**
+Portfolio personnel destiné à présenter mon parcours, mes compétences techniques, mes réalisations et mes travaux en géomatique.
 
 ## 🛠️ Technologies et outils
-
-- **SIG :** QGIS, ArcGIS, R
-- **Cartographie et WebGIS :** Leaflet, HTML, CSS, JavaScript
-- **Bases de données spatiales :** PostgreSQL, PostGIS, SQL
-- **Programmation et analyse :** Python, R
-- **Topographie :** AutoCAD, Covadis, Leica Infinity
-
-## 🎯 Objectif
-
-Approfondir mes compétences en géomatique, développer des solutions géospatiales utiles et contribuer à la valorisation de l'information géographique à travers des projets concrets.
-
-## 🛠️ Compétences techniques
 
 **SIG et cartographie**
 
@@ -43,35 +50,43 @@ Approfondir mes compétences en géomatique, développer des solutions géospati
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/PostGIS-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-**Développement web et outils**
+**Développement web**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 
-## 📂 Projets
+**Topographie et environnement de travail**
 
-| Projet | Description |
-|:---|:---|
-| [WebMapping Sanitaire de Thiès](https://github.com/fallmouhamadoufadel/webmapping_santer) | Cartographie web et analyse spatiale des structures sanitaires de la ville de Thiès. |
-| [Portfolio géomatique](https://github.com/fallmouhamadoufadel/portfolio) | Présentation de mes compétences, réalisations et projets en géomatique. |
-
-## 🕒 Activité récente
-
-<!-- REPOS:START -->
-**0** dépôts publics · **0** ⭐ · **0** langages
-
-| Projet | Description | Langage | Dernière mise à jour |
-|--------|-------------|---------|----------------------|
-
-**Répartition des langages**
-
-| Langage | Dépôts | Part |
-|---------|--------|------|
-<!-- REPOS:END -->
+AutoCAD · Covadis · Leica Infinity · XAMPP · Git
 
 ## 📊 Statistiques GitHub
 
-![Stats](https://github-readme-stats.vercel.app/api?username=fallmouhamadoufadel&show_icons=true&hide_border=true)
-![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=fallmouhamadoufadel&layout=compact&hide_border=true)
+<p align="center">
+  <img height="180" src="https://streak-stats.demolab.com/?user=fallmouhamadoufadel&theme=merko&hide_border=true" alt="Série de contributions GitHub">
+</p>
+
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=fallmouhamadoufadel&show_icons=true&theme=transparent" alt="Statistiques GitHub">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs?username=fallmouhamadoufadel&layout=compact&langs_count=6&theme=transparent" alt="Langages les plus utilisés">
+</p>
+
+## 🎯 Objectif
+
+Continuer à développer mes compétences en géomatique, approfondir mes connaissances en programmation et concevoir des solutions géospatiales répondant à des problématiques concrètes.
+
+## 📫 Me contacter
+
+<p align="center">
+  <a href="mailto:fallmouhamadoufadel01@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="[https://www.linkedin.com/in/TON_IDENTIFIANT](https://www.linkedin.com/in/mouhamadoufadelfall/)">
+    <img src="https://img.shields.io/badge/LinkedIn-Mon%20profil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
+
+<p align="center">
+  <i>Ouvert aux échanges, collaborations et opportunités dans le domaine de la géomatique.</i>
+</p>
